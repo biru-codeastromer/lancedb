@@ -508,6 +508,9 @@ class Contextualizer:
     def text_col(self, text_col: str) -> Contextualizer:
         """Set the text column used to make the context window.
 
+        Rows with null text count towards the window but add no text. A window with
+        only null text is an empty string.
+
         Parameters
         ----------
         text_col: str
